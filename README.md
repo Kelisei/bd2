@@ -7,6 +7,8 @@ Trabajos prácticos de **Bases de Datos 2** (UNLP Informática), divididos en do
 - `parte1/` — primer TP (aplicación Java + Maven).
 - `parte2/` — segunda parte del TP.
 
+> 📚 **Resumen cavernícola**: 9 temas + PDF en [`resumen_cavernicola/`](resumen_cavernicola/README.md).
+
 Cada parte tiene su `pom.xml`; los artefactos de build no se versionan.
 
 ---

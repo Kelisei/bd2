@@ -15,6 +15,14 @@
 - `material/screenshots/` — tablas y reglas JPA/Hibernate
 - `material/acid-rdbms-mongodb-redis.png`
 
+## Parciales
+
+- [Carpeta de parciales 2026](material/parciales/parcial_bd2/)
+- [Tema 1 (PDF)](material/parciales/parcial_bd2/2026_primera_fecha_tema_1/2026_tema_1.pdf)
+- [Tema 2 (PDF)](material/parciales/parcial_bd2/2026_primera_fecha_tema_2/2026_tema2.pdf)
+- [Fotos tema 1](material/parciales/parcial_bd2/2026_primera_fecha_tema_1/)
+- [Fotos tema 2](material/parciales/parcial_bd2/2026_primera_fecha_tema_2/)
+
 ## Correlativas
 
 - `S0303` — Bases de Datos 1 — [BD1](https://github.com/Kelisei/BD1/blob/main/INDICE.md)

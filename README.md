@@ -1,0 +1,14 @@
+# BD2 · Bases de Datos 2
+
+Trabajos prácticos de **Bases de Datos 2** (UNLP Informática), divididos en dos entregas.
+
+## Contenido
+
+- `parte1/` — primer TP (aplicación Java + Maven).
+- `parte2/` — segunda parte del TP.
+
+Cada parte tiene su `pom.xml`; los artefactos de build no se versionan.
+
+---
+
+Parte del [índice de la facultad](https://github.com/Kelisei/facultad).

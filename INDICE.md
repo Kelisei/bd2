@@ -9,7 +9,6 @@
 - `parte1/` — primer TP (Java + Maven)
 - `parte2/` — segunda parte
 - `resumen_cavernicola/` — 9 temas + PDF
-- `material/MongoDB.pdf`, `material/Redis.pdf`
 - `material/BBDD2_2026_TP1.pdf`
 - `material/parciales/parcial_bd2/` — parciales 2026
 - `material/analisis_query_methods_spring_data.txt`

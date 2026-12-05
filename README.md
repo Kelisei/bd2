@@ -18,8 +18,6 @@ Trabajos prácticos de **Bases de Datos 2** (UNLP Informática), divididos en do
 
 De Discord **#bd2**:
 
-- `material/MongoDB.pdf` — teoría de MongoDB.
-- `material/Redis.pdf` — teoría de Redis.
 - `material/BBDD2_2026_TP1.pdf` — enunciado del TP1 (ORM con Hibernate/JPA).
 - `material/parciales/parcial_bd2/` — parciales 2026, temas 1 y 2 (PDFs y fotos).
 - `material/analisis_query_methods_spring_data.txt` — análisis de opciones múltiples de Spring Data.

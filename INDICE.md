@@ -4,16 +4,22 @@
 
 [← Índice central](https://github.com/Kelisei/facultad#plan-2021) · [README del repo](README.md)
 
-## Contenido del repo
+## Resumen propio
 
-- `parte1/` — primer TP (Java + Maven)
-- `parte2/` — segunda parte
-- `resumen_cavernicola/` — 9 temas + PDF
-- `material/BBDD2_2026_TP1.pdf`
-- `material/parciales/parcial_bd2/` — parciales 2026
-- `material/analisis_query_methods_spring_data.txt`
-- `material/screenshots/` — tablas y reglas JPA/Hibernate
-- `material/acid-rdbms-mongodb-redis.png`
+- [Resumen Cavernícola de BD2](resumen_cavernicola/README.md) — 9 temas + PDF.
+- [PDF compilado](resumen_cavernicola/Resumen_Cavernicola_BD2.pdf)
+
+## Trabajos prácticos
+
+- [Parte 1](parte1/) — Java + Maven.
+- [Parte 2](parte2/)
+- [TP1 2026 (PDF)](material/BBDD2_2026_TP1.pdf)
+
+## Material útil
+
+- [Screenshots de JPA/Hibernate](material/screenshots/)
+- [Comparativa ACID: relacional, MongoDB y Redis](material/acid-rdbms-mongodb-redis.png)
+- [Análisis de query methods de Spring Data](material/analisis_query_methods_spring_data.txt)
 
 ## Parciales
 

@@ -9,6 +9,7 @@
 - `parte1/` — primer TP (Java + Maven)
 - `parte2/` — segunda parte
 - `resumen_cavernicola/` — 9 temas + PDF
+- `material/acid-rdbms-mongodb-redis.png` — comparativa ACID RDBMS/MongoDB/Redis
 
 ## Correlativas
 

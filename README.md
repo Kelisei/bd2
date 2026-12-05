@@ -14,6 +14,10 @@ Trabajos prácticos de **Bases de Datos 2** (UNLP Informática), divididos en do
 
 > 📚 **Resumen cavernícola**: 9 temas + PDF en [`resumen_cavernicola/`](resumen_cavernicola/README.md).
 
+## Material extra
+
+- `material/acid-rdbms-mongodb-redis.png` — tabla comparativa de ACID: RDBMS vs MongoDB (<4.0) vs Redis (de Discord #bd2).
+
 Cada parte tiene su `pom.xml`; los artefactos de build no se versionan.
 
 ---

@@ -16,7 +16,15 @@ Trabajos prácticos de **Bases de Datos 2** (UNLP Informática), divididos en do
 
 ## Material extra
 
-- `material/acid-rdbms-mongodb-redis.png` — tabla comparativa de ACID: RDBMS vs MongoDB (<4.0) vs Redis (de Discord #bd2).
+De Discord **#bd2**:
+
+- `material/MongoDB.pdf` — teoría de MongoDB.
+- `material/Redis.pdf` — teoría de Redis.
+- `material/BBDD2_2026_TP1.pdf` — enunciado del TP1 (ORM con Hibernate/JPA).
+- `material/parciales/parcial_bd2/` — parciales 2026, temas 1 y 2 (PDFs y fotos).
+- `material/analisis_query_methods_spring_data.txt` — análisis de opciones múltiples de Spring Data.
+- `material/screenshots/` — tablas de estados, reglas JPA/Hibernate, JPQL y consultas.
+- `material/acid-rdbms-mongodb-redis.png` — comparativa ACID.
 
 Cada parte tiene su `pom.xml`; los artefactos de build no se versionan.
 

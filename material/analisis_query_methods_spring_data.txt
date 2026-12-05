@@ -1,0 +1,54 @@
+Entiendo perfectamente la frustración. Los exámenes de opciones múltiples (y más en programación) suelen tener "trampas" de redacción o depender de detalles muy técnicos en la jerarquía de clases.
+
+Ese puntaje de **0.25/1** suele darse en plataformas (como Moodle) cuando las respuestas correctas suman 1 punto, pero las incorrectas restan puntaje, o cuando te faltó marcar una opción que era considerada correcta.
+
+Aquí tenés el desglose exacto de cada afirmación y por qué es técnica y conceptualmente correcta o incorrecta en Spring Data JPA, ideal para que lo lleves a tus apuntes.
+
+### Análisis de las opciones
+
+* **a. [ ] `CrudRepository` provee las operaciones básicas (guardar, actualizar, eliminar, obtener todos) sin necesidad de implementarlas, esto gracias a que hereda de `Repository**`
+* **Veredicto:** **CORRECTA** (Te faltó marcar esta).
+* **Por qué:** Esta es la "magia" principal de Spring Data. `Repository` es una interfaz marcadora (no tiene métodos). Cuando `CrudRepository` hereda de ella, le avisa a Spring Data en tiempo de ejecución que debe generar un proxy (una implementación automática) para esa interfaz. Por lo tanto, obtienes las operaciones sin programarlas *gracias a* esa herencia que dispara el mecanismo del framework.
+
+
+* **b. [X] Un Query Method deriva la consulta a partir del nombre del método y sus parámetros.**
+* **Veredicto:** **CORRECTA** (Generalmente aceptada).
+* **Por qué:** Es el concepto base de los *Derived Queries* (ej. `findByNombreAndApellido(String nombre, String apellido)`).
+* *Nota al margen (posible trampa del profesor):* Siendo extremadamente puristas, la consulta (el SQL/JPQL en sí) se deriva **solo del nombre** del método. Los parámetros no arman la consulta, sino que proveen los *valores* que se inyectan en ella. Sin embargo, en el 99% de la bibliografía académica, esta afirmación se considera verdadera porque el *signature* completo es lo que hace funcionar al Query Method.
+
+
+* **c. [ ] `@Query` solo admite SQL nativo; no permite escribir consultas en lenguaje orientado a objetos.**
+* **Veredicto:** **INCORRECTA**.
+* **Por qué:** Es exactamente al revés. Por defecto, la anotación `@Query` utiliza **JPQL** (Java Persistence Query Language), que es orientado a objetos (trabajas con el nombre de tus Entidades y sus atributos, no con tablas de base de datos). Para usar SQL nativo tenés que forzarlo explícitamente con `@Query(value = "...", nativeQuery = true)`.
+
+
+* **d. [X] `JpaRepository` extiende a `CrudRepository` agregando operaciones adicionales.**
+* **Veredicto:** **CORRECTA** (Pero con un asterisco de jerarquía).
+* **Por qué:** Conceptualmente es correctísimo. `JpaRepository` te da todo lo de `CrudRepository` y le suma cosas específicas de JPA (como `flush()`, `saveAndFlush()`, o paginación avanzada).
+* *Posible trampa:* No la extiende de forma *directa*. En las versiones modernas de Spring, `JpaRepository` extiende de `ListCrudRepository` y `ListPagingAndSortingRepository`, las cuales a su vez heredan de `CrudRepository`. Algunos profesores muy estrictos marcan esto como falso por no ser una extensión "directa", pero en la programación orientada a objetos la herencia es transitiva. Lo más seguro es que tu profesor la considere correcta.
+
+
+* **e. [ ] Un Query Method derivado por nombre puede resolver cualquier consulta, incluyendo agrupaciones y subconsultas, sin necesidad de `@Query`.**
+* **Veredicto:** **INCORRECTA**.
+* **Por qué:** Los Query Methods tienen limitaciones. Son excelentes para filtros simples (`findBy...`, `countBy...`), pero no tienen soporte para operaciones complejas de base de datos como `GROUP BY` elaborados o subconsultas (`SELECT ... WHERE id IN (SELECT...)`). Para eso sí o sí necesitas armar un `@Query`.
+
+
+* **f. [X] En una consulta `@Query` se pueden usar parámetros nombrados (`@Param`) o posicionales (`?1`, `?2`).**
+* **Veredicto:** **CORRECTA**.
+* **Por qué:** Spring Data JPA soporta ambos enfoques. Podés usar orden posicional (ej. `WHERE e.nombre = ?1 AND e.edad = ?2`) o, la forma más recomendada y legible, parámetros nombrados (ej. `WHERE e.nombre = :nombre` y lo enlazas en el método con `@Param("nombre")`).
+
+
+
+---
+
+### Conclusión sobre tu calificación (0.25/1)
+
+Las afirmaciones que deberían estar marcadas como **correctas** en un examen estándar son la **a**, **b**, **d** y **f**.
+
+Al haber marcado **b, d, f**, te faltó marcar la **a**.
+El sistema de calificación probablemente te dio 0.25 porque:
+
+1. Te penalizó severamente por dejar la opción **a** sin marcar.
+2. O bien, el profesor considera que la opción **b** o la **d** son "falsas" por los detalles puristas técnicos mencionados arriba (la consulta derivando estrictamente del nombre y no de los parámetros; o la herencia indirecta de `JpaRepository`).
+
+Para repasar de cara a próximos intentos, tené muy presente el rol de la interfaz `Repository` (opción a) como disparador para que el framework inyecte código en tiempo de ejecución.

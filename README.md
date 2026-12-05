@@ -1,3 +1,8 @@
+<!-- plan-2021 -->
+> 📚 **Plan 2021 · Lic. en Sistemas** · `SI405` · 4.º año · 7.º semestre
+> [Índice del repo](INDICE.md) · [Índice central](https://github.com/Kelisei/facultad#plan-2021)
+<!-- /plan-2021 -->
+
 # BD2 · Bases de Datos 2
 
 Trabajos prácticos de **Bases de Datos 2** (UNLP Informática), divididos en dos entregas.
